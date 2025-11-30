@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ONLY FOR U — Page 2</title>
+
+<style>
+html, body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    font-family: Arial, sans-serif;
+    overflow-x: hidden;
+}
+
+/* ЗАДНИЙ ФОН (Можешь поменять на видео или фото) */
+#bg-video, #bg-image {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+}
+
+#bg-image {
+    display: none; /* Если хочешь использовать фото — включишь */
+}
+
+/* Контент */
+.container {
+    max-width: 800px;
+    margin: auto;
+    margin-top: 60px;
+    background: rgba(0,0,0,0.6);
+    padding: 40px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 0 25px #00eaff;
+    animation: fadeIn 2s ease;
+}
+
+/* Заголовок */
+h1 {
+    font-size: 48px;
+    color: #c0f808;
+    animation: neon 1.8s infinite alternate;
+    margin-bottom: 30px;
+}
+
+/* Текст */
+.text-block {
+    font-size: 18px;
+    color: #c0f808;
+    line-height: 1.7;
+    text-align: justify;
+    opacity: 0;
+    animation: fadeInText 2.5s ease forwards;
+}
+
+/* Кнопка перехода */
+button {
+    margin-top: 30px;
+    padding: 20px 30px;
+    background: #be121f;
+    color: #cba109;
+    font-size: 18px;
+    border: none;
+    cursor: pointer;
+    border-radius: 12px;
+    transition: 0.3s;
+    box-shadow: 0 0 15px #d6180a;
+}
+
+button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 25px #ff00ff;
+}
+
+/* Анимации */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeInText {
+    0% { opacity: 0; transform: translateY(25px); }
+    100% { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes neon {
+    0% { text-shadow: 0 0 10px #ff5100, 0 0 20px #ff5100; }
+    100% { text-shadow: 0 0 20px #ffa200, 0 0 40px #ffa200; }
+}
+/* Кнопка перехода с анимацией */
+button {
+    margin-top: 30px;
+    padding: 20px 30px;
+    background: #140041;
+    color: #cba109;
+    font-size: 18px;
+    border: none;
+    cursor: pointer;
+    border-radius: 12px;
+    transition: 0.3s;
+    box-shadow: 0 0 15px #d6180a;
+    animation: glowBtn 1.8s infinite alternate;
+}
+
+/* Анимация сияния */
+@keyframes glowBtn {
+    0% {
+        box-shadow: 0 0 15px #d6180a, 0 0 25px #ff2a3a;
+    }
+    50% {
+        box-shadow: 0 0 20px #ff2a3a, 0 0 35px #ff5a6f;
+    }
+    100% {
+        box-shadow: 0 0 15px #d6180a, 0 0 25px #ff2a3a;
+    }
+}
+
+button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 25px #ff5a6f, 0 0 45px #ff7a9f;
+}
+.btn {
+    display: inline-block;
+    margin: 15px 10px;
+    padding: 20px 30px;
+    background: #be121f;
+    color: #cba109;
+    font-size: 18px;
+    text-decoration: none;
+    border-radius: 12px;
+    box-shadow: 0 0 15px #d6180a;
+    transition: 0.3s;
+    animation: glowBtn 1.8s infinite alternate;
+}
+
+.btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 25px #ff5a6f, 0 0 45px #ff7a9f;
+}
+
+/* Анимация сияния */
+@keyframes glowBtn {
+    0% {
+        box-shadow: 0 0 15px #2c0ad6, 
+    }
+    20% {
+        box-shadow: 0 0 20px #2a5cff, 
+    }
+    70% {
+        box-shadow: 0 0 15px #d6180a,
+    }
+}
+
+</style>
+</head>
+<body>
+
+<!-- Фон ВИДЕО (можешь заменить файл) -->
+<video autoplay muted loop id="bg-video">
+    <source src="WhatsApp Video 2025-11-22 at 14.15.32.mp4" type="video/mp4">
+</video>
+
+<!-- Если хочешь ФОТО вместо видео, включи этот блок -->
+<!-- 
+<img id="bg-image" src="yourphoto.jpg">
+-->
+
+<div class="container">
+    <h1>Тепло Ваших сообщений</h1>
+
+    <p class="text-block">
+    Общаться с Вами было как смотреть «Кухню» после долгого дня — уютно, тепло и с тем самым вкусом жизни, которого так не хватает. Ваши сообщения звучали как фоновая музыка из сериала — ненавязчиво, но делали день лучше. А Ваши добрые глаза и тёплый оттенок лица создавали свет, под который даже кофе казался вкуснее. Якоб когда-то сказал: «Опыт — это когда понимаешь, что делал глупость, но с умным лицом». Теперь я понимаю, как ценен тот уют, который был рядом с Вами.   
+    </p>
+
+  <a href="diawxr.html" class="btn">← Назад</a>
+<a href="diawxr3.html" class="btn">Перейти →</a>
+
+</div>
+
+</body>
+</html>
